@@ -1,0 +1,14 @@
+// CSS Custom Properties for theme
+:root {
+  --primary-color: #0070f3;
+  --secondary-color: #ff4081;
+  --text-color: #333;
+  --background-color: #fff;
+  --font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+// SCSS variables for mixins and functions
+$breakpoint-mobile: 768px;
+$breakpoint-tablet: 1024px;
+$spacing-sm: 1rem;
+$spacing-md: 2rem;
